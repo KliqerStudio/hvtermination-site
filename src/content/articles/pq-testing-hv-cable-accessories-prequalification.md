@@ -10,7 +10,7 @@ tags:
   - Standards
   - Materials
 image: /articles/prequalification-test-hv-cable-systems.png
-imageAlt: Infographic of the prequalification test for HV cable systems: about 8,760 hours, at least 180 heating cycles of 24 hours each, split into roughly 8 hours of heating and 16 hours of cooling.
+imageAlt: "Infographic of the prequalification test for HV cable systems: about 8,760 hours, at least 180 heating cycles of 24 hours each, split into roughly 8 hours of heating and 16 hours of cooling."
 ---
 
 Ask a buyer which tests a new termination has passed and you will usually hear "type tested". That answer is true and incomplete. A type test shows a design survives a defined set of electrical stresses once. It does not show how the same design behaves after hundreds of thermal cycles with the cable expanding, the insulation interfaces moving and the field grading material ageing under voltage. That gap is what prequalification (PQ) was created to close.
